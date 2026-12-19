@@ -1,4 +1,4 @@
-FROM python:3.15.3-slim-bookworm@sha256:703fe652e2a2e47adbeaad9e7513221004a80f013c7c2e01a5ddccf2854c43cc AS install
+FROM python:3.15.3-slim-bookworm@sha256:3f1c57229e6d4d05e1ddeedf43f48c5b8f9ed327b1a6983702b933012d737f3e AS install
 
 SHELL ["/bin/bash", "-x", "-o", "pipefail", "-c"]
 
